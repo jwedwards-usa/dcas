@@ -145,15 +145,15 @@
     },
     "ISRG": {
       "asset_symbol": "ISRG",
-      "captured_at_utc": "2026-12-02T14:50:24Z",
+      "captured_at_utc": "2026-12-02T18:51:33Z",
       "dcasStatus": "current",
-      "dcasValue": -1.2721,
-      "lastDecodedDailyCandleClosePrice": 417.98,
+      "dcasValue": -1.2634,
+      "lastDecodedDailyCandleClosePrice": 418.62,
       "lastDecodedDailyCandleCloseSource": "position_sidecar_1d_close",
       "lastDecodedDailyCandleCloseTimeUtc": "2026-12-02T14:30:00Z",
       "lineSide": "below",
-      "updated_at_utc": "2026-12-02T14:50:24Z",
-      "visualColor": "red",
+      "updated_at_utc": "2026-12-02T18:51:33Z",
+      "visualColor": "green",
       "visualColorSource": "websocket_plot_2_4"
     },
     "MRVL": {
@@ -352,5 +352,5 @@
       "visualColorSource": "websocket_plot_2_4"
     }
   },
-  "last_run_time_utc": "2026-12-02T18:50:59Z"
+  "last_run_time_utc": "2026-12-02T18:51:33Z"
 }
