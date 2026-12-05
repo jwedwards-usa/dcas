@@ -106,15 +106,15 @@
     },
     "BTCUSD": {
       "asset_symbol": "BTCUSD",
-      "captured_at_utc": "2026-12-04T23:42:19Z",
+      "captured_at_utc": "2026-12-05T06:18:07Z",
       "dcasStatus": "current",
-      "dcasValue": -2.5834,
-      "lastDecodedDailyCandleClosePrice": 45582.54,
+      "dcasValue": -2.6125,
+      "lastDecodedDailyCandleClosePrice": 44750.7,
       "lastDecodedDailyCandleCloseSource": "position_sidecar_1d_close",
-      "lastDecodedDailyCandleCloseTimeUtc": "2026-12-04T00:00:00Z",
+      "lastDecodedDailyCandleCloseTimeUtc": "2026-12-05T00:00:00Z",
       "lineSide": "below",
-      "updated_at_utc": "2026-12-04T23:42:19Z",
-      "visualColor": "green",
+      "updated_at_utc": "2026-12-05T06:18:07Z",
+      "visualColor": "red",
       "visualColorSource": "websocket_plot_2_4"
     },
     "ECHO": {
@@ -249,15 +249,15 @@
     },
     "SOLUSD": {
       "asset_symbol": "SOLUSD",
-      "captured_at_utc": "2026-12-04T23:44:36Z",
+      "captured_at_utc": "2026-12-05T06:18:19Z",
       "dcasStatus": "current",
-      "dcasValue": -1.7959,
-      "lastDecodedDailyCandleClosePrice": 57.87,
+      "dcasValue": -1.7953,
+      "lastDecodedDailyCandleClosePrice": 57.72,
       "lastDecodedDailyCandleCloseSource": "position_sidecar_1d_close",
-      "lastDecodedDailyCandleCloseTimeUtc": "2026-12-04T00:00:00Z",
+      "lastDecodedDailyCandleCloseTimeUtc": "2026-12-05T00:00:00Z",
       "lineSide": "below",
-      "updated_at_utc": "2026-12-04T23:44:36Z",
-      "visualColor": "green",
+      "updated_at_utc": "2026-12-05T06:18:19Z",
+      "visualColor": "red",
       "visualColorSource": "websocket_plot_2_4"
     },
     "SPCX": {
@@ -352,5 +352,5 @@
       "visualColorSource": "websocket_plot_2_4"
     }
   },
-  "last_run_time_utc": "2026-12-04T23:45:38Z"
+  "last_run_time_utc": "2026-12-05T06:18:19Z"
 }
